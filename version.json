@@ -1,15 +1,15 @@
 {
-  "code": 16,
-  "name": "1.8.0",
+  "code": 17,
+  "name": "1.8.1",
   "force": true,
-  "url": "https://raw.githubusercontent.com/joaquinnachman/tabl-n/main/apk/Tablon-1.8.0.apk",
-  "page": "https://raw.githubusercontent.com/joaquinnachman/tabl-n/main/apk/Tablon-1.8.0.apk",
-  "size": 588822,
-  "sha256": "b16f1e5d2d3879f86567c9f2f4f96172dd3f4c8059fa30a08e4e9222facd39b1",
+  "url": "https://raw.githubusercontent.com/joaquinnachman/tabl-n/main/apk/Tablon-1.8.1.apk",
+  "page": "https://raw.githubusercontent.com/joaquinnachman/tabl-n/main/apk/Tablon-1.8.1.apk",
+  "size": 592919,
+  "sha256": "eb5996edabcd5096a398b111ffb419070f0ae958a8c948f6d308d02ace154340",
   "pmver": "1.11.7.5",
   "notes": [
-    "Tu equipo en el calendario: los partidos aparecen en Google Calendar y se actualizan solos (fechas nuevas, cambios de horario, postergados y resultados)",
-    "Se activa en Ajustes → Calendario, en la tarjeta de Mi equipo o en la página de cada equipo",
-    "Podés elegir un calendario propio de Tablón o uno de tu cuenta de Google (así se ve también en la PC), y un aviso antes de cada partido"
+    "Al entrar a la app se actualiza todo sola: resultados, partidos en vivo, tablas y la pantalla en la que estabas",
+    "Mientras llega lo nuevo, lo viejo se ve atenuado con un aviso \"Actualizando…\" y después \"Al día\"",
+    "En el diseño Claro se leen mejor los botones de opciones"
   ]
 }
