@@ -1,15 +1,15 @@
 {
-  "code": 17,
-  "name": "1.8.1",
+  "code": 18,
+  "name": "1.8.2",
   "force": true,
-  "url": "https://raw.githubusercontent.com/joaquinnachman/tabl-n/main/apk/Tablon-1.8.1.apk",
-  "page": "https://raw.githubusercontent.com/joaquinnachman/tabl-n/main/apk/Tablon-1.8.1.apk",
-  "size": 592919,
-  "sha256": "eb5996edabcd5096a398b111ffb419070f0ae958a8c948f6d308d02ace154340",
+  "url": "https://raw.githubusercontent.com/joaquinnachman/tabl-n/main/apk/Tablon-1.8.2.apk",
+  "page": "https://raw.githubusercontent.com/joaquinnachman/tabl-n/main/apk/Tablon-1.8.2.apk",
+  "size": 609300,
+  "sha256": "cc7bb52552f7fcfcd7fe533b1154b9e0c9843dfbc84981007420ed08b1a5533b",
   "pmver": "1.11.7.5",
   "notes": [
-    "Al entrar a la app se actualiza todo sola: resultados, partidos en vivo, tablas y la pantalla en la que estabas",
-    "Mientras llega lo nuevo, lo viejo se ve atenuado con un aviso \"Actualizando…\" y después \"Al día\"",
-    "En el diseño Claro se leen mejor los botones de opciones"
+    "Historial con campeones y subcampeones de todas las competiciones desde su primera edición: Libertadores desde 1960, Champions desde 1956, Mundial desde 1930, Copa América desde 1916, Premier desde 1888, LaLiga, Serie A, Bundesliga y más",
+    "En las copas, el resultado de la final",
+    "Tocá una temporada para ver sus partidos (cuando hay datos)"
   ]
 }
