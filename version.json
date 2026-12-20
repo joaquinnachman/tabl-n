@@ -1,15 +1,14 @@
 {
-  "code": 18,
-  "name": "1.8.2",
+  "code": 19,
+  "name": "1.9.0",
   "force": true,
-  "url": "https://raw.githubusercontent.com/joaquinnachman/tabl-n/main/apk/Tablon-1.8.2.apk",
-  "page": "https://raw.githubusercontent.com/joaquinnachman/tabl-n/main/apk/Tablon-1.8.2.apk",
-  "size": 609300,
-  "sha256": "cc7bb52552f7fcfcd7fe533b1154b9e0c9843dfbc84981007420ed08b1a5533b",
+  "url": "https://raw.githubusercontent.com/joaquinnachman/tabl-n/main/apk/Tablon-1.9.0.apk",
+  "page": "https://raw.githubusercontent.com/joaquinnachman/tabl-n/main/apk/Tablon-1.9.0.apk",
+  "size": 617566,
+  "sha256": "6e3b339dde9325216143fcc61a637991739e0075d5d487a07de4bbc9f20ae810",
   "pmver": "1.11.7.5",
   "notes": [
-    "Historial con campeones y subcampeones de todas las competiciones desde su primera edición: Libertadores desde 1960, Champions desde 1956, Mundial desde 1930, Copa América desde 1916, Premier desde 1888, LaLiga, Serie A, Bundesliga y más",
-    "En las copas, el resultado de la final",
-    "Tocá una temporada para ver sus partidos (cuando hay datos)"
+    "Widget de un solo equipo: mantené apretada la pantalla de inicio → Widgets → Tablón → «Un equipo» y elegí, por ejemplo, Boca. Muestra su partido en vivo o el próximo, con cuenta regresiva",
+    "El widget chico de próximo partido ahora se lee entero (torneo y cuenta regresiva sin cortes)"
   ]
 }
