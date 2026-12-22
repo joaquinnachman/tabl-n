@@ -1,14 +1,15 @@
 {
-  "code": 19,
-  "name": "1.9.0",
+  "code": 20,
+  "name": "1.10.0",
   "force": true,
-  "url": "https://raw.githubusercontent.com/joaquinnachman/tabl-n/main/apk/Tablon-1.9.0.apk",
-  "page": "https://raw.githubusercontent.com/joaquinnachman/tabl-n/main/apk/Tablon-1.9.0.apk",
-  "size": 617566,
-  "sha256": "6e3b339dde9325216143fcc61a637991739e0075d5d487a07de4bbc9f20ae810",
+  "url": "https://raw.githubusercontent.com/joaquinnachman/tabl-n/main/apk/Tablon-1.10.0.apk",
+  "page": "https://raw.githubusercontent.com/joaquinnachman/tabl-n/main/apk/Tablon-1.10.0.apk",
+  "size": 629998,
+  "sha256": "cc1c6485c21896a81fd77569a730fd71aa58eba593eafc4799811b22d85de96a",
   "pmver": "1.11.7.5",
   "notes": [
-    "Widget de un solo equipo: mantené apretada la pantalla de inicio → Widgets → Tablón → «Un equipo» y elegí, por ejemplo, Boca. Muestra su partido en vivo o el próximo, con cuenta regresiva",
-    "El widget chico de próximo partido ahora se lee entero (torneo y cuenta regresiva sin cortes)"
+    "El widget de cada equipo toma los colores de ese equipo",
+    "El calendario se actualiza cada hora (antes, cada 4) y también cuando se actualizan los widgets",
+    "Más partidos y horarios: el calendario y los widgets ahora cruzan ESPN con Promiedos. Los que no tienen día y hora confirmados figuran como «a confirmar»"
   ]
 }
