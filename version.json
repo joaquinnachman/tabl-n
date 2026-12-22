@@ -1,15 +1,14 @@
 {
-  "code": 20,
-  "name": "1.10.0",
+  "code": 21,
+  "name": "1.10.1",
   "force": true,
-  "url": "https://raw.githubusercontent.com/joaquinnachman/tabl-n/main/apk/Tablon-1.10.0.apk",
-  "page": "https://raw.githubusercontent.com/joaquinnachman/tabl-n/main/apk/Tablon-1.10.0.apk",
+  "url": "https://raw.githubusercontent.com/joaquinnachman/tabl-n/main/apk/Tablon-1.10.1.apk",
+  "page": "https://raw.githubusercontent.com/joaquinnachman/tabl-n/main/apk/Tablon-1.10.1.apk",
   "size": 629998,
-  "sha256": "cc1c6485c21896a81fd77569a730fd71aa58eba593eafc4799811b22d85de96a",
+  "sha256": "9fb246892281b5844a5910b825b7193295bbe58fce4862dc6bb4967c4022a820",
   "pmver": "1.11.7.5",
   "notes": [
-    "El widget de cada equipo toma los colores de ese equipo",
-    "El calendario se actualiza cada hora (antes, cada 4) y también cuando se actualizan los widgets",
-    "Más partidos y horarios: el calendario y los widgets ahora cruzan ESPN con Promiedos. Los que no tienen día y hora confirmados figuran como «a confirmar»"
+    "Arreglado el widget «Próximo partido»: vuelve a mostrar el partido más próximo entre todos tus equipos favoritos",
+    "Tu equipo principal ya no tapa a otro que juega antes"
   ]
 }
