@@ -1,17 +1,13 @@
 {
-  "code": 22,
-  "name": "1.11.0",
+  "code": 23,
+  "name": "1.11.1",
   "force": true,
-  "url": "https://raw.githubusercontent.com/joaquinnachman/tabl-n/main/apk/Tablon-1.11.0.apk",
-  "page": "https://raw.githubusercontent.com/joaquinnachman/tabl-n/main/apk/Tablon-1.11.0.apk",
+  "url": "https://raw.githubusercontent.com/joaquinnachman/tabl-n/main/apk/Tablon-1.11.1.apk",
+  "page": "https://raw.githubusercontent.com/joaquinnachman/tabl-n/main/apk/Tablon-1.11.1.apk",
   "size": 654928,
-  "sha256": "11cd59373922f4e1d4fcfd721fd861d40414cc03725d87c05fca2d02431a8658",
+  "sha256": "75098f06e6e42f528a8fd056652073f20060e1e5b1f2bed1aa5be305b896c38f",
   "pmver": "1.11.7.5",
   "notes": [
-    "Avisos con sonido por equipo: 15 minutos antes, goles, rojas y final. Vienen apagados: se prenden en Ajustes",
-    "Widget nuevo «Mis próximos partidos»: la agenda de todos tus equipos",
-    "Simulador de tabla en Torneos → Simular, con promedios y descenso en la Liga Profesional",
-    "La página de cada equipo y el widget grande también usan Promiedos",
-    "Arreglado: los partidos argentinos sin horario figuran otra vez «a confirmar»"
+    "Logo nuevo: la T de Tablón, que es palo y travesaño, con la pelota al ángulo"
   ]
 }
