@@ -1,13 +1,17 @@
 {
-  "code": 23,
-  "name": "1.11.1",
+  "code": 24,
+  "name": "1.11.2",
   "force": true,
-  "url": "https://raw.githubusercontent.com/joaquinnachman/tabl-n/main/apk/Tablon-1.11.1.apk",
-  "page": "https://raw.githubusercontent.com/joaquinnachman/tabl-n/main/apk/Tablon-1.11.1.apk",
-  "size": 654928,
-  "sha256": "75098f06e6e42f528a8fd056652073f20060e1e5b1f2bed1aa5be305b896c38f",
+  "url": "https://raw.githubusercontent.com/joaquinnachman/tabl-n/main/apk/Tablon-1.11.2.apk",
+  "page": "https://raw.githubusercontent.com/joaquinnachman/tabl-n/main/apk/Tablon-1.11.2.apk",
+  "size": 659024,
+  "sha256": "8ad3464929182a07d8dbe6fa56f9420766d56f75887c6051c2966db1b2a0bcd4",
   "pmver": "1.11.7.5",
   "notes": [
-    "Logo nuevo: la T de Tablón, que es palo y travesaño, con la pelota al ángulo"
+    "Goleadores vuelve a funcionar en todas las ligas",
+    "Historial al día: Boca campeón de Liga y de la Copa Argentina 2026, River del Clausura, y los campeones nuevos se suman solos",
+    "Primera 2027: reglamento nuevo y fixture de la temporada que viene",
+    "Se lee bien en pantallas chicas, con letra grande y con el teléfono acostado",
+    "Fechas con el mes, textos en castellano y nombres sin cortar"
   ]
 }
