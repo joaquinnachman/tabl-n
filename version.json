@@ -1,17 +1,14 @@
 {
-  "code": 24,
-  "name": "1.11.2",
+  "code": 25,
+  "name": "1.12.0",
   "force": true,
-  "url": "https://raw.githubusercontent.com/joaquinnachman/tabl-n/main/apk/Tablon-1.11.2.apk",
-  "page": "https://raw.githubusercontent.com/joaquinnachman/tabl-n/main/apk/Tablon-1.11.2.apk",
-  "size": 659024,
-  "sha256": "8ad3464929182a07d8dbe6fa56f9420766d56f75887c6051c2966db1b2a0bcd4",
+  "url": "https://raw.githubusercontent.com/joaquinnachman/tabl-n/main/apk/Tablon-1.12.0.apk",
+  "page": "https://raw.githubusercontent.com/joaquinnachman/tabl-n/main/apk/Tablon-1.12.0.apk",
+  "size": 700053,
+  "sha256": "880aa1647586c0186439ccc9d5bf85f6605f46140fe17d133c5e1e2d4b08d7a3",
   "pmver": "1.11.7.5",
   "notes": [
-    "Goleadores vuelve a funcionar en todas las ligas",
-    "Historial al día: Boca campeón de Liga y de la Copa Argentina 2026, River del Clausura, y los campeones nuevos se suman solos",
-    "Primera 2027: reglamento nuevo y fixture de la temporada que viene",
-    "Se lee bien en pantallas chicas, con letra grande y con el teléfono acostado",
-    "Fechas con el mes, textos en castellano y nombres sin cortar"
+    "Los días sin partidos: una pelota llorando y un partidazo que se jugó ese mismo día, con el resumen en YouTube",
+    "Hay hasta tres partidos por cada día del año: tocá \"Otro partido\" para cambiar"
   ]
 }
