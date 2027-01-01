@@ -8,6 +8,13 @@ App de fútbol para Android: partidos del día, en vivo, tablas (también en viv
 2. Abrí el archivo. Si Android lo pide, permití instalar apps de esa fuente (el navegador o Archivos).
 3. Listo. Desde ahí, cuando haya una versión nueva la app avisa y se actualiza sola, sin desinstalar nada.
 
+## Privacidad y términos
+
+- [Política de privacidad](PRIVACIDAD.md)
+- [Términos de uso](TERMINOS.md)
+
+Tablón no es una app oficial de ningún club, liga ni medio. Consultas: pestaña Issues de este repositorio.
+
 ## Para el que la mantiene
 
 - `version.json` es lo que consulta la app: si `code` es mayor que el de la app instalada, ofrece (o exige, con `"force": true`) la actualización.

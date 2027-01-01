@@ -1,14 +1,17 @@
 {
-  "code": 25,
-  "name": "1.12.0",
+  "code": 26,
+  "name": "1.13.0",
   "force": true,
-  "url": "https://raw.githubusercontent.com/joaquinnachman/tabl-n/main/apk/Tablon-1.12.0.apk",
-  "page": "https://raw.githubusercontent.com/joaquinnachman/tabl-n/main/apk/Tablon-1.12.0.apk",
-  "size": 700053,
-  "sha256": "880aa1647586c0186439ccc9d5bf85f6605f46140fe17d133c5e1e2d4b08d7a3",
+  "url": "https://raw.githubusercontent.com/joaquinnachman/tabl-n/main/apk/Tablon-1.13.0.apk",
+  "page": "https://raw.githubusercontent.com/joaquinnachman/tabl-n/main/apk/Tablon-1.13.0.apk",
+  "size": 733078,
+  "sha256": "32b85eef7c356f7c1568dcb1351efb8bab2a612f1ceb5e40a6dab3b5221818c4",
   "pmver": "1.11.7.5",
   "notes": [
-    "Los días sin partidos: una pelota llorando y un partidazo que se jugó ese mismo día, con el resumen en YouTube",
-    "Hay hasta tres partidos por cada día del año: tocá \"Otro partido\" para cambiar"
+    "Modo marcador: el partido en gigante, con el celular acostado y la pantalla siempre prendida",
+    "¿Qué necesita tu equipo?: qué tiene que pasar para clasificar, salir campeón o zafar del descenso",
+    "Trivia del día con racha, resumen de la semana y filtro por los canales que tenés",
+    "Compartí partidos y tablas como imagen",
+    "Arreglos del cambio de año en tablas, goleadores y simulador"
   ]
 }
